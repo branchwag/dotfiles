@@ -35,7 +35,7 @@
     },
     
     "network": {
-        "format-wifi": "{essid} {ipaddr}",
+        "format-wifi": "{essid}",
         "format-ethernet": "{ipaddr}",
         "format-disconnected": "Disconnected",
         "tooltip-format": "{ifname} via {gwaddr}",

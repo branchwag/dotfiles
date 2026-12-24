@@ -61,13 +61,6 @@ fi
 # opencode
 export PATH=/home/whiterabbit/.opencode/bin:$PATH
 
-# Personal Jesus CLI
-alias pj='DATABASE_URL=$HOME/CodingStuff/area51/aiMagic/personalJesus/data/chat.db OLLAMA_URL=http://localhost:11434 MODEL_NAME=qwen2.5:7b $HOME/CodingStuff/area51/aiMagic/personalJesus/target/release/pj'
-
 #ESP32 support
 . $HOME/export-esp.sh
 export PATH="$HOME/bin:$PATH"
-
-
-# Added by Antigravity CLI installer
-export PATH="/home/whiterabbit/.local/bin:$PATH"

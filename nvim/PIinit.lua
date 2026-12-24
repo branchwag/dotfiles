@@ -1013,25 +1013,6 @@ require("lazy").setup({
 			--  Check out: https://github.com/echasnovski/mini.nvim
 		end,
 	},
-	-- Markdown preview with live browser sync
-	{
-		"iamcco/markdown-preview.nvim",
-		cmd = { "MarkdownPreviewToggle", "MarkdownPreview", "MarkdownPreviewStop" },
-		build = function()
-			vim.fn.system({ "bash", "-c", "cd app && npx --yes yarn install" })
-		end,
-		init = function()
-			vim.g.mkdp_filetypes = { "markdown" }
-		end,
-		ft = { "markdown" },
-		keys = {
-			{
-				"<leader>mp",
-				"<cmd>MarkdownPreviewToggle<cr>",
-				desc = "[M]arkdown [P]review Toggle",
-			},
-		},
-	},
 	{
 		"nvim-neo-tree/neo-tree.nvim",
 		branch = "v3.x",

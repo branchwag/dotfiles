@@ -262,6 +262,11 @@ hl.bind("CTRL + SHIFT + right", hl.dsp.window.swap({ direction = "right" }))
 hl.bind("CTRL + SHIFT + up",    hl.dsp.window.swap({ direction = "up" }))
 hl.bind("CTRL + SHIFT + down",  hl.dsp.window.swap({ direction = "down" }))
 
+-- Move window to one side, re-splitting the layout that way
+-- (e.g. two stacked windows + left/right = side by side)
+hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ direction = "right" }))
+
 -- Resize windows
 hl.bind(mainMod .. " + ALT + left",  hl.dsp.window.resize({ x = -40, y = 0 }))
 hl.bind(mainMod .. " + ALT + right", hl.dsp.window.resize({ x = 40,  y = 0 }))

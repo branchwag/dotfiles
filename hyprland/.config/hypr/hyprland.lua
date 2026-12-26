@@ -221,7 +221,7 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + T", hl.dsp.layout("togglesplit")) -- dwindle
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/.local/bin/focus-or-launch-browser"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("zen-browser"))
 hl.bind("CTRL + ALT + T", hl.dsp.exec_cmd(terminal))
 
 -- Move focus with mainMod + arrow keys
